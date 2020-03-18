@@ -1,4 +1,3 @@
-## Month  
 [October](#October) | [December](#December) | [January](#January) | [February](#February) | [March](#March) 
 
 ## October
