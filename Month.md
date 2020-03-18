@@ -81,3 +81,8 @@
 **[23/02/20]** LinearSVM model trained. Confusion matrix calculated. 5-fold cross validation performed. Removed recipes with less than 3 ingredients from anticancer top list. Embedded recipes and ingredients plotted in 2D. Cuisines retrieved for each recipe from Recipe1M+ dataset;
 
 **[27/02/20]** It was increased (50 -> 100) the number of features in each word2vec vector which resulted in a an increase of accuracy in cuisine classification and ingredients embedding. Spectral clustering applied to the last embedding succesfuly. Normalization of confusion matrix;
+
+## March
+**[09/03/20]** [Project report]() submitted;
+
+**[16/03/20]** [Poster]() finished;
