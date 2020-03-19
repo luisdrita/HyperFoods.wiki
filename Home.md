@@ -83,6 +83,6 @@
 **[27/02/20]** It was increased (50 -> 100) the number of features in each word2vec vector which resulted in a an increase of accuracy in cuisine classification and ingredients embedding. Spectral clustering applied to the last embedding succesfuly. Normalization of confusion matrix;
 
 ## March
-**[09/03/20]** [Project report]() submitted;
+**[09/03/20]** [Project report](https://github.com/warcraft12321/HyperFoods/blob/master/thesis/report.pdf) submitted;
 
-**[16/03/20]** [Poster]() finished;
+**[16/03/20]** [Poster](https://github.com/warcraft12321/HyperFoods/blob/master/thesis/poster.pdf) finished;
